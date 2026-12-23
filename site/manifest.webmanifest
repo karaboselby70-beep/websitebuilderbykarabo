@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "Website Builder by Karabo",
+  "short_name": "Karabo",
+  "description": "Websites for South African small businesses, from R2,000. See prices, find the right package and get a free preview on WhatsApp.",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fa",
+  "theme_color": "#0b6b4f",
+  "lang": "en-ZA",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "/img/screen-home.webp", "sizes": "540x1170", "type": "image/webp", "form_factor": "narrow", "label": "Prices and free preview"},
+    {"src": "/img/screen-finder.webp", "sizes": "540x1170", "type": "image/webp", "form_factor": "narrow", "label": "Website finder"}
+  ],
+  "shortcuts": [
+    {"name": "See prices", "url": "/#prices", "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Which website fits me?", "url": "/#finder", "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

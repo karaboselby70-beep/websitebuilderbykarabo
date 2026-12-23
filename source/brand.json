@@ -1,0 +1,17 @@
+{
+  "current": "karabo",
+  "brands": {
+    "karabo":  {"name": "Website Builder by Karabo", "short": "Karabo", "mark": "K", "tagline": "Websites for small businesses across South Africa"},
+    "kgoro":   {"name": "Kgoro Studio", "short": "Kgoro", "mark": "K", "tagline": "Websites for small businesses across South Africa"},
+    "bopa":    {"name": "Bopa Digital", "short": "Bopa", "mark": "B", "tagline": "Websites for small businesses across South Africa"},
+    "karaboweb": {"name": "KaraboWeb", "short": "KaraboWeb", "mark": "K", "tagline": "Websites for small businesses across South Africa"}
+  },
+  "site_url": "https://websitebuilderbykarabo.co.za",
+  "whatsapp_intl": "27761332692",
+  "whatsapp_local": "076 133 2692",
+  "linkedin": "https://www.linkedin.com/in/karabo-selby-motsheudi",
+  "github": "https://github.com/karaboselby70-beep",
+  "google_site_verification": "HxJ6iBZRrcwxAnk4b8hSm6NZDRX02AIdOnt9eHKjUPE",
+  "android_package": "za.karabo.websitebuilder",
+  "android_sha256": "REPLACE_WITH_PLAY_APP_SIGNING_SHA256"
+}

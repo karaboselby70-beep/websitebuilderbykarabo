@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /sample/
+
+Sitemap: https://websitebuilderbykarabo.co.za/sitemap.xml
